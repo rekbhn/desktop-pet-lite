@@ -1,0 +1,7 @@
+{
+  "pet_file": "stork 2.gif",
+  "behavior": "walk",
+  "scale_percent": 99,
+  "animation_speed_percent": 100,
+  "flip_horizontal": false
+}
